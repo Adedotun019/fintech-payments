@@ -9,11 +9,11 @@ decimal availableBalance = creditLimit - outstandingBalance;
 
 //Collect customer info and decimal parse payment amount for calculation
 Console.Write("Please enter your first name :");
-string firstName = Console.ReadLine();
+string firstName = Console.ReadLine() ?? "";
 Console.Write("Please enter your last name :");
-string lastName = Console.ReadLine();
+string lastName = Console.ReadLine() ?? "";
 Console.Write("Please enter your Unique ID :");
-string uniqueIdInput = Console.ReadLine();
+string uniqueIdInput = Console.ReadLine() ?? "";
 
 //Whoop Whoop! thats the sound of the police.
 
@@ -22,7 +22,7 @@ if (uniqueId == uniqueIdInput)
 
    Console.WriteLine($"Welcome {firstName} {lastName}.");
    Console.Write("Please enter your payment amount :");
-   string paymentAmountInput = Console.ReadLine();
+   string paymentAmountInput = Console.ReadLine() ?? "";
    decimal paymentAmount = decimal.Parse(paymentAmountInput);
 
    Console.WriteLine("CUSTOMER ACCOUNT SUMMARY");
